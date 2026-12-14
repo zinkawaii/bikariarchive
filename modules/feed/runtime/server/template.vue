@@ -2,7 +2,8 @@
 
 <script lang="ts" setup>
   import { encodeXML } from "entities";
-  import { variables } from "#build/feed.mjs";
+  // 服务端上下文不被允许从 `#build` 导入
+  import { variables } from "../../../../.nuxt/feed.mjs";
   import css from "./template.vue?vue&type=style&index=0&inline&lang.css";
 
   defineProps<{

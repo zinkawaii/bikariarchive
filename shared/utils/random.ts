@@ -10,7 +10,7 @@ export function randomInt(from: number, to: number) {
 
 // 获取随机哈希
 export function randomHash(length: number) {
-  return crypto.randomUUID().replaceAll("-", "").slice(0, length);
+  return crypto.randomUUID?.().replaceAll("-", "").slice(0, length) ?? Math.random().toString(16).slice(-length);
 }
 
 // 获取单个数组的随机项

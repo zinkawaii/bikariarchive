@@ -4,7 +4,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "^12.15.0"
+      "version": "^12.29.0"
     },
     "runtime": {
       "name": "node",
@@ -15,7 +15,7 @@
     "dev": "nuxt dev",
     "build": "nuxt build",
     "preview": "nuxt preview",
-    "eslint": "eslint -c .config/eslint.config.ts",
+    "eslint": "eslint -c .config/eslint.config.js",
     "typecheck": "nuxt typecheck",
     "new": "pnpm --filter @bikari/article new",
     "task:article": "pnpm --filter @bikari/article dev",
@@ -29,6 +29,7 @@
     "entities": "catalog:utils",
     "github-slugger": "catalog:utils",
     "katex": "catalog:utils",
+    "nitro": "catalog:nuxt",
     "pinia": "catalog:vue",
     "pinia-plugin-persistedstate": "catalog:vue",
     "plain-shiki": "catalog:utils",
@@ -59,6 +60,7 @@
     "defu": "catalog:utils",
     "eslint": "catalog:lint",
     "mongoose": "catalog:database",
+    "nitro": "catalog:nuxt",
     "nuxt": "catalog:nuxt",
     "nuxt-auth-utils": "catalog:nuxt",
     "nuxt-schema-org": "catalog:nuxt",
