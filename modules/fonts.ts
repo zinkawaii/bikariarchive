@@ -36,6 +36,7 @@ export default defineNuxtModule({
     name,
   },
   async setup() {
+    const srcUrl = "https://cdn.jsdelivr.net";
     const cdnUrl = "https://s4.zstatic.net";
     const cacheDir = `node_modules/.cache/${cacheName}`;
 
@@ -45,18 +46,14 @@ export default defineNuxtModule({
         continue;
       }
 
-      const cssUrl = new URL(path, cdnUrl);
-      const res = await fetch(cssUrl, {
-        headers: {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-        },
-      });
-      const css = await res.text();
+      const buildEntry = new URL(path, srcUrl);
+      const runtimeEntry = new URL(path, cdnUrl);
+      const css = await fetch(buildEntry).then((res) => res.text());
 
       await mkdir(cacheDir, { recursive: true });
       await writeFile(
         targetPath,
-        css.replaceAll(/(?<=url\((['"]?))[^'"]*?(?=\1\))/g, (url) => new URL(url, cssUrl).toString()),
+        css.replaceAll(/(?<=url\((['"]?))[^'"]*?(?=\1\))/g, (url) => new URL(url, runtimeEntry).toString()),
       );
 
       consola.success(`[Fonts] Fetch (${standardName})`);
