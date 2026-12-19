@@ -10,24 +10,24 @@ overrides:
   "@nuxt/cli": npm:@nuxt/cli-nightly@^4.0.0-2610090719-f2e6cde
   # @nuxt/icon > @nuxt/devtools-kit@^3.4.2
   "@nuxt/devtools-kit": &nuxt/devtools ^4.3.0
-  "@nuxt/kit": npm:@nuxt/kit-nightly@^5.0.0-2612141223-bb78e4d
-  "@nuxt/schema": npm:@nuxt/schema-nightly@^5.0.0-2612141223-bb78e4d
+  "@nuxt/kit": npm:@nuxt/kit-nightly@^5.0.0-2612181845-8a8bf3b
+  "@nuxt/schema": npm:@nuxt/schema-nightly@^5.0.0-2612181845-8a8bf3b
   # @vue/language-core > @vue/compiler-dom@^3.5.0
-  "@vue/compiler-dom": &vue ^3.6.0-rc.19
+  "@vue/compiler-dom": &vue ^3.6.0-rc.20
   # @vue-macros/common > @vue/compiler-sfc@^3.5.22
   "@vue/compiler-sfc": *vue
   # pinia, vue-router > @vue/devtools-api@^8.2.1
   "@vue/devtools-api": ^9.0.0-rc.6
   # @vue/language-core > @vue/shared@^3.5.0
   "@vue/shared": *vue
-  nitro: npm:nitro-nightly@^3.0.261103-rc
-  nuxt: npm:nuxt-nightly@^5.0.0-2612141223-bb78e4d
+  nitro: npm:nitro-nightly@^3.0.1-20261219-002354-d7c0b56f
+  nuxt: npm:nuxt-nightly@^5.0.0-2612181845-8a8bf3b
   # @nuxtjs/sitemap, nuxt-auth-utils, nuxtseo-shared > ofetch@^1.5.1
   ofetch: ^2.0.0-alpha.3
   # @nuxtjs/sitemap > oxc-parser@^0.141.0
   oxc-parser: "-"
   # @nuxt/nitro-server > rolldown@~1.3.2
-  rolldown: ^1.4.0
+  rolldown: ^1.5.1
   typescript: npm:typescript-native-bridge@^6.0.3-bridge.23.tsgo.7.0.2
   # @nuxt/vite-builder > vite-plugin-checker@^0.14.5
   vite-plugin-checker: "-"
@@ -49,7 +49,7 @@ catalogs:
     unified: ^11.0.5
     unist-util-visit: ^5.2.0
   database:
-    mongoose: ^9.13.4
+    mongoose: ^9.13.6
   iconify:
     "@iconify-json/fa7-solid": ^1.2.5
   lint:
@@ -62,15 +62,15 @@ catalogs:
     "@bikariya/shiki": *bikariya
     "@nuxt/devtools": *nuxt/devtools
     "@nuxt/icon": ^2.6.5
-    "@nuxtjs/robots": ^7.3.0
-    "@nuxtjs/sitemap": ^9.4.0
-    "@pinia/nuxt": ^1.0.3
+    "@nuxtjs/robots": ^7.3.1
+    "@nuxtjs/sitemap": ^9.4.1
+    "@pinia/nuxt": ^1.0.4
     "@vueuse/nuxt": &vueuse ^15.1.0
     nitro: ^3.0.261211-rc
     nuxt: ^4.7.1
-    nuxt-auth-utils: ^0.6.4
+    nuxt-auth-utils: ^0.6.5
     nuxt-schema-org: ^7.2.0
-    nuxt-seo-utils: ^9.2.0
+    nuxt-seo-utils: ^9.2.1
     nuxt-site-config: ^5.2.0
   types:
     "@types/node": ^26.6.12
@@ -79,7 +79,7 @@ catalogs:
     "@clack/prompts": ^1.9.0
     "@shikijs/transformers": &shiki ^4.6.1
     alien-signals: ^3.2.1
-    arktype: ^3.0.6
+    arktype: ^3.0.11
     aws4fetch: ^1.0.20
     bgmt: ^0.3.2
     chokidar: ^6.0.1
@@ -90,7 +90,7 @@ catalogs:
     github-slugger: ^2.0.0
     katex: ^0.19.1
     mrmime: ^2.0.1
-    ocache: ^0.3.2
+    ocache: ^0.3.3
     pathe: ^2.0.3
     plain-shiki: ^0.3.2
     propathy: ^0.2.1
@@ -104,14 +104,14 @@ catalogs:
     yaml: ^2.9.1
     zfeed: ^0.2.4
   volar:
-    "@volar/language-core": &volar ^2.4.33
+    "@volar/language-core": &volar ^2.4.34
     "@volar/typescript": *volar
   vue:
     "@vueuse/core": *vueuse
     "@vueuse/router": *vueuse
-    pinia: ^4.1.0
+    pinia: ^4.1.1
     pinia-plugin-persistedstate: ^4.7.1
-    vue: ^3.5.47
-    vue-component-type-helpers: &vls ^3.4.1
-    vue-router: ^5.7.1
+    vue: ^3.5.48
+    vue-component-type-helpers: &vls ^3.4.3
+    vue-router: ^5.7.6
     vue-tsc: *vls
