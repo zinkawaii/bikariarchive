@@ -23,5 +23,9 @@ logs
 .env.*
 !.env.example
 
+# Syncthing
+.stfolder
+.stignore
+
 content/generated
 tsconfig.tsbuildinfo
