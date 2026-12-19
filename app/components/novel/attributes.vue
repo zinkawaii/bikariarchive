@@ -1,9 +1,8 @@
 <script lang="ts" setup>
-  type Attr = "volume" | "read-count" | "word-count" | "publish-date" | "update-date";
+  type Attr = "volume" | "word-count" | "publish-date" | "update-date";
 
   const props = withDefaults(defineProps<{
     art: Article;
-    count?: number;
     attrs: Attr[];
     wrap?: boolean;
   }>(), {
@@ -20,11 +19,6 @@
       attr: "volume",
       icon: "fa7-solid:scroll",
       content: () => props.art.volumeInfo.title,
-    },
-    {
-      attr: "read-count",
-      icon: "fa7-solid:eye",
-      content: () => `${props.count ?? "?"} 阅读`,
     },
     {
       attr: "word-count",

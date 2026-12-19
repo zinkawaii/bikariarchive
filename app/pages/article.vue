@@ -91,21 +91,6 @@
       .slice(0, 128),
   });
 
-  // 添加阅读记录
-  const count = ref<number>();
-  onMounted(async () => {
-    await until(status).toBe("success");
-
-    const res = await $fetch("/api/article", {
-      method: "patch",
-      body: {
-        token: post.value!.token,
-      },
-    });
-
-    count.value = res.count;
-  });
-
   // 防抖化请求
   const debouncedExecute = Zin.debounce(async () => {
     await execute();
@@ -130,7 +115,7 @@
     <aside-outline v-else :target="articleComp?.$el"/>
   </template>
   <meow-widget>
-    <novel-header :art :count/>
+    <novel-header :art/>
     <novel-decrypt v-if="art.encrypted && !decrypted" v-model="password" @decrypt="debouncedExecute"/>
     <mb-skeleton v-else-if="status !== `success` && !post"/>
     <bikariya-article

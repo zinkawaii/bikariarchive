@@ -14,10 +14,3 @@ export interface CommentDataSchema {
   token?: string;
   status: "pending" | "public";
 }
-
-export interface ReadRecordSchema {
-  ip: string;
-  time: Date;
-  novel: string;
-  index: string;
-}

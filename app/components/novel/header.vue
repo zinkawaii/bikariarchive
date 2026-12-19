@@ -1,7 +1,6 @@
 <script lang="ts" setup>
   defineProps<{
     art: Article;
-    count?: number;
   }>();
 </script>
 
@@ -11,8 +10,7 @@
     <h1 class="novel-title">{{ art.title }}</h1>
     <novel-attributes
       :art
-      :count
-      :attrs="[`read-count`, `word-count`, `publish-date`, `update-date`]"
+      :attrs="[`word-count`, `publish-date`, `update-date`]"
     />
     <nuxt-link v-if="art.prev" class="novel-adjacent is-prev" :to="art.prev?.route">
       <iconify name="fa7-solid:chevron-left"/>

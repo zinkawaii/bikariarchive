@@ -1,7 +1,7 @@
 import { type } from "arktype";
 import { defineHandler } from "nitro";
 import { useDatabase } from "nitro/database";
-import { createError, getValidatedQuery, useRuntimeConfig } from "nuxt/server";
+import { createError, getValidatedQuery } from "nuxt/server";
 import type { Root } from "@bikari/article";
 import { Article } from "#shared/utils/article";
 
@@ -9,7 +9,6 @@ export type GetArticleQuery = typeof schema.inferIn;
 
 export interface GetArticleResponse {
   body: Root;
-  token: string;
 }
 
 const schema = type({
@@ -19,7 +18,6 @@ const schema = type({
 });
 
 export default defineHandler<{ query: GetArticleQuery }, Promise<GetArticleResponse>>(async (event) => {
-  const config = useRuntimeConfig();
   const db = useDatabase("content");
   const query = await getValidatedQuery(event, schema);
 
@@ -53,14 +51,7 @@ export default defineHandler<{ query: GetArticleQuery }, Promise<GetArticleRespo
     (row: { body: string }) => JSON.parse(row.body),
   );
 
-  // 生成代币
-  const token = {
-    novel: query.novel,
-    index: query.index,
-  };
-
   return {
     body,
-    token: encryptArticleToken(token, config.article.key),
   };
 });
