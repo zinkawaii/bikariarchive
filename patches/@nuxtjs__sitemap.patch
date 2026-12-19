@@ -1,13 +1,13 @@
 diff --git a/dist/module.mjs b/dist/module.mjs
-index f6611b1..6f6642c 100644
+index 855c8ae959b812704554e7bd4b93c2ba472ecc1c..eb82de6683b3ba70153c7d9198f5c834dbfa4137 100644
 --- a/dist/module.mjs
 +++ b/dist/module.mjs
-@@ -18,7 +18,7 @@ import { colors } from 'consola/utils';
- import { splitForLocales, robotsBlocksIndexing, createPathFilter } from '../dist/runtime/utils-pure.js';
- import { p as parseHtmlExtractSitemapMeta } from './shared/sitemap.BoMnWHOt.mjs';
- import { normaliseDate } from '../dist/runtime/server/sitemap/urlset/normalise.js';
--import { parseSync } from 'oxc-parser';
-+import { parseSync } from 'rolldown/utils';
- import { getUndeclaredIdentifiersInFunction } from 'oxc-walker';
- import { mapPathForI18nPages, splitPathForI18nLocales as splitPathForI18nLocales$1, expandCompactLocaleRoute, normalizeLocales, generatePathForI18nPages } from 'nuxtseo-shared/i18n';
- import 'ultrahtml';
+@@ -16,7 +16,7 @@ import { withSiteUrl } from "nuxt-site-config/kit";
+ import { createPathFilter, robotsBlocksIndexing, splitForLocales } from "./runtime/utils-pure.js";
+ import { i as parseHtmlExtractSitemapMeta, n as isAriaHidden, r as isIgnoredSitemapImage, t as hasDataSitemapIgnore } from "./parseHtmlExtractSitemapMeta-DBtGndYQ.mjs";
+ import { normaliseDate } from "./runtime/server/sitemap/urlset/normalise.js";
+-import { parseSync } from "oxc-parser";
++import { parseSync } from "rolldown/utils";
+ import { getUndeclaredIdentifiersInFunction } from "oxc-walker";
+ import { expandCompactLocaleRoute, generatePathForI18nPages, mapPathForI18nPages as mapPathForI18nPages$1, normalizeLocales, splitPathForI18nLocales as splitPathForI18nLocales$1 } from "nuxtseo-shared/i18n";
+ // src/content-sources.ts

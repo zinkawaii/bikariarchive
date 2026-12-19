@@ -1,6 +1,6 @@
 {
   "eslint.options": {
-    "overrideConfigFile": ".config/eslint.config.ts"
+    "overrideConfigFile": ".config/eslint.config.js"
   },
   "eslint.workingDirectories": [
     "."

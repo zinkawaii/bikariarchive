@@ -3,7 +3,7 @@
 import { type CodeMapping, forEachEmbeddedCode, type LanguagePlugin, type VirtualCode } from "@volar/language-core";
 import { computed, signal, trigger } from "alien-signals";
 import { dirname, join, matchesGlob } from "pathe";
-import { createParser, type Document, type TextEdit } from "satorigear";
+import { createDocumentParser, type Document, type TextEdit } from "satorigear";
 import type { Config } from "@bikari/article";
 import type { Root } from "mdast";
 import type ts from "typescript";
@@ -15,7 +15,7 @@ interface Context {
   config: Config;
 }
 
-const parser = createParser({
+const parser = createDocumentParser({
   features: {
     attributes: true,
     binding: true,
